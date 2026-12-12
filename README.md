@@ -36,3 +36,4 @@ streamlit run app.py
 - Données simulées : à remplacer par de vraies données exportées de Firebase.
 - Peu de features ; on pourrait ajouter le type de question, l'heure, le nombre de tentatives.
 - Piste : système de recommandation de quiz.
+Démo en ligne : https://ton-lien.streamlit.app
