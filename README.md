@@ -2,7 +2,7 @@
 
 Analyse de données et prédiction des étudiants en difficulté, en complément de l'application mobile [QuizFlow](https://github.com/kz18-vs/quizflow_app).
 
-> ⚠️ **Les données sont simulées** (`generate_data.py`) : 300 étudiants, 4 quiz de 10 questions, 12 000 réponses. Les résultats illustrent la méthode, pas un cas réel.
+>  **Les données sont simulées** (`generate_data.py`) : 300 étudiants, 4 quiz de 10 questions, 12 000 réponses. Les résultats illustrent la méthode, pas un cas réel.
 
 ## Problème
 Peut-on repérer tôt, à partir des 3 premiers quiz, les étudiants qui seront en difficulté (< 50 %) au quiz suivant ? Quelles questions posent le plus de problèmes ?
